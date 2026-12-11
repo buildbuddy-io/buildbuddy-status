@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.buildbuddy.io.ico",
     "slug": "build-buddy-cloud",
     "status": "up",
-    "uptime": "99.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.65%",
+    "uptime": "99.91%",
+    "uptimeDay": "76.94%",
+    "uptimeWeek": "96.71%",
+    "uptimeMonth": "99.22%",
+    "uptimeYear": "99.59%",
     "time": 232,
-    "timeDay": 180,
-    "timeWeek": 272,
+    "timeDay": 190,
+    "timeWeek": 273,
     "timeMonth": 278,
     "timeYear": 232,
     "dailyMinutesDown": {
@@ -25,7 +25,9 @@
       "2026-08-20": 493,
       "2026-10-20": 98,
       "2026-10-28": 106,
-      "2026-11-20": 9
+      "2026-11-20": 9,
+      "2026-12-11": 35,
+      "2026-12-10": 297
     }
   },
   {
@@ -40,9 +42,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 287,
-    "timeDay": 121,
-    "timeWeek": 209,
-    "timeMonth": 204,
+    "timeDay": 229,
+    "timeWeek": 206,
+    "timeMonth": 205,
     "timeYear": 298,
     "dailyMinutesDown": {
       "2026-07-18": 24
@@ -60,9 +62,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 322,
-    "timeDay": 259,
-    "timeWeek": 401,
-    "timeMonth": 335,
+    "timeDay": 336,
+    "timeWeek": 409,
+    "timeMonth": 337,
     "timeYear": 324,
     "dailyMinutesDown": {}
   },
@@ -77,11 +79,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 305,
-    "timeDay": 565,
-    "timeWeek": 425,
-    "timeMonth": 340,
-    "timeYear": 304,
+    "time": 306,
+    "timeDay": 612,
+    "timeWeek": 464,
+    "timeMonth": 349,
+    "timeYear": 306,
     "dailyMinutesDown": {}
   }
 ]
